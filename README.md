@@ -219,3 +219,5 @@ Outputs are generated in `dist\AetherDrop\` (portable) and `dist\AetherDrop-1.0.
 Created by **Mitsu** · Based on [OrbitDrop](https://github.com/i3sam/OrbitDrop) by Mohammed Essam.
 
 Licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
+
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/aetherdrop/)
